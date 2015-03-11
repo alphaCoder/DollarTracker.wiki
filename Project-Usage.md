@@ -12,7 +12,7 @@ Each **ExpenseStory** has the following fields
 * Start Date
 * End Date
 
-For a **Shared ExpenseStory** more that one person add **Expense** at a time.
+For a **Shared ExpenseStory** more than one person add **Expense** at a time.
 
 Each **ExpenseStory** can have 0 or more **Expense** items
 
