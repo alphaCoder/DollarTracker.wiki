@@ -16,4 +16,5 @@ User can be
 * An individual user
 * A family (basically 2 or more people)
  
-
+# Documentation
+[Project Usage](https://github.com/alphaCoder/DollarTracker/wiki/Project-Usage)
