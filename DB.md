@@ -1,0 +1,1 @@
+[Edmx diagram](http://i.imgur.com/dwz4ypf.png)
