@@ -8,6 +8,7 @@ DollarTracker is a Web Application used to track every dollar you spent/saved. T
 * Track your expenditure
 * Track your savings
 * Analyze your savings to expenditure through various data charts
+* Collaborate expense reports with friends and family members 
 
 # Who are the Users?
 
